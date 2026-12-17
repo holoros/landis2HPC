@@ -1,3 +1,5 @@
+> **Status (17 December 2026).** This is research software. No journal manuscript based on it has been submitted and no outside coauthors have been invited. Draft text in `docs/` is unreviewed and AI assisted. See [docs/STATUS.md](docs/STATUS.md) for what is and is not verified.
+
 # LANDIS-II HPC + PERSEUS Multi-State Calibration
 
 This repository provides two layers of LANDIS-II infrastructure for OSC Cardinal
@@ -70,7 +72,7 @@ scenario-submission backend.
   regionally biased. See `docs/crossstate_literature_bias_memo.md`.
 - **Four-tier calibration ladder** (Tier 0 literature, Tier 1 uniform, Tier 1.5 per
   ecoregion, Tier 2 per species) closes the gap with state-specific optima.
-- **Calibration changes 100-year biomass asymptotes by 7 to 67%** — for Washington the
+- **Unverified draft result: calibration changes 100-year biomass asymptotes by 7 to 67%** — for Washington the
   median year-100 biomass falls from 562 to 185 Mg/ha, a level correction rather than a
   growth shutdown (53% of plots still accrue biomass). See `docs/WA_calibration_effect_memo.md`.
 - **Tier 2 recovers ecologically coherent per-species structure** — Maine balsam fir gets
@@ -83,8 +85,7 @@ scenario-submission backend.
 ### Quick start
 
 ```bash
-# Browse the integrated methods paper
-less docs/methods_paper_FINAL_ASSEMBLY.md
+# Browse the unreviewed draft text
 
 # Open the Forest Intelligence GUI (scenario builder, growth curves, calibration)
 xdg-open perseus/dashboard/perseus_forest_intelligence_v1.html
@@ -128,10 +129,6 @@ landis2HPC/
 │   └── tests/                           # Reproducibility scripts
 │
 └── docs/                                # All documentation
-    ├── email_landis_foundation.md       # Original .NET 8 patch context (Layer 1)
-    ├── methods_paper_FINAL_ASSEMBLY.md  # Integrated methods paper
-    ├── methods_paper_section_*.md       # Individual section drafts
-    ├── scenario_paper_*.md              # Companion paper (3 sections)
     ├── calibration_degeneracy_finding.md  # Novel methodological contribution
     ├── stress_validation_framework.md   # 6-test framework design
     ├── stress_validation_results.md     # Executed results (5 of 6 passing)
@@ -144,8 +141,6 @@ landis2HPC/
     ├── crossstate_literature_bias_memo.md  # Regional sign-flip synthesis
     ├── me_tier2_multiplier_structure_memo.md  # ME per-species correction structure
     ├── SESSION_HANDOFF_2026-05-21.md    # Latest session handoff
-    ├── deposit_plan.md                  # GitHub + Zenodo strategy
-    └── references.bib                   # 40-entry bibliography
 ```
 
 ## License

@@ -1,3 +1,5 @@
+> **Status notice (17 December 2026).** This file is unreviewed planning or draft text generated with AI assistance. No manuscript based on it was submitted, and it was not circulated to coauthors. Statements in it about submission, acceptance, coauthors or authorship are not true. See `docs/STATUS.md`.
+
 # PERSEUS / landis2HPC changelog
 
 ## v1.9 — 2026-06-04 — Eastern Hardwood Central (IN, OH) statewide carbon
@@ -41,7 +43,7 @@ Both fixes are in production. The 3 resubmits (jobs 11262262/63/64) used them an
 
 ### Pending after v1.9
 
-- v1.9 Zenodo new version: stage with new_version.py from zenodo-deposit skill (parent DOI 10.5281/zenodo.20526411). Needs a fresh Zenodo token from Aaron.
+- v1.9 Zenodo new version: stage with new_version.py from zenodo-deposit skill (concept DOI 10.5281/zenodo.20526410). Needs a fresh Zenodo token from Aaron.
 - v1.10 (IN COTT+SIM): launcher is staged at `/users/PUOM0008/crsfaaron/launch_v110_in_v2.sh`. Expected to lift IN per-plot LL from -1.31 toward -0.5 to -0.9, and (if hypothesis holds) lift the IN/OH statewide n from ~190 to closer to the cluster's actual plot count.
 
 ### Files added
@@ -457,10 +459,10 @@ Foundational work culminating in the v1.0-rc1 milestone.
 - Matched-n GA Tier 1 (θ = 0.30) vs Tier 2 evaluation to set GA's production tier.
 - Methods Section 3.3 refresh with multi-state Tier 2 numbers.
 
-### v2.0 — methods paper acceptance + Zenodo DOI
+### v2.0 (planned; no manuscript exists)
 - Mint Zenodo DOI via GitHub-to-Zenodo webhook.
 - Update README + bioRxiv abstract with DOI.
-- Final accepted-paper figure refresh.
+- Figure refresh if a manuscript is ever written.
 
 ### v3.0 — companion scenario factorial paper
 - Apply v1.0 production calibrations to a 27-cell climate × harvest × disturbance factorial.

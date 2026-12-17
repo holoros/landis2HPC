@@ -13,7 +13,6 @@ scientific calibration infrastructure for state-scale forest carbon projection.
 xdg-open dashboard/atlas/index.html  # or any browser; no server required
 
 # Read the integrated methods paper
-less ../docs/methods_paper_FINAL_ASSEMBLY.md
 
 # Inspect best-fit calibration vectors
 cat theta_best/ME_tier2_theta_best.csv
@@ -111,18 +110,12 @@ perseus/
 
 | File | Description |
 |---|---|
-| `methods_paper_FINAL_ASSEMBLY.md` | Integrated methods paper (~10,000 words) — recommended starting point |
-| `methods_paper_section_*.md` | Individual section drafts |
-| `methods_paper_section_3_REFRESH.md` | Latest Section 3 with full WA T1 ladder |
-| `scenario_paper_*.md` | Companion scenario paper (3 sections) |
 | `stress_validation_framework.md` | The 6-test framework design |
 | `stress_validation_results.md` | Executed results (5 of 6 tests passing) |
 | `calibration_degeneracy_finding.md` | Paper-novel methodological contribution |
 | `T2_pairing_fix_resolution.md` | Full debug audit for Tier 2 CMA-ES |
 | `disturbance_extensions.md` | v8 Apptainer extension validation memo |
 | `GUI_scope_memo.md` | Decision framework for next-step LANDIS GUI |
-| `deposit_plan.md` | GitHub + Zenodo deposit strategy |
-| `references.bib` | 40-entry BibTeX bibliography |
 
 ## Stress + validation framework
 
@@ -164,10 +157,7 @@ overfitting concerns. Five of six tests are executed and passing:
 ## Citation
 
 ```
-Weiskittel, A.R., Lucash, M.S., Scheller, R.M., et al. (2026).
-Multi-state inverse parameterization of LANDIS-II Biomass Succession
-against the FIA inventory cycle: a calibration ladder for Maine, Georgia,
-and Washington forests. Environmental Modelling & Software, submitted.
+Weiskittel, A.R. (2026). PERSEUS multi-state LANDIS-II calibration framework (v1.8) [Software]. Zenodo. https://doi.org/10.5281/zenodo.20526411
 ```
 
 ## Hardware requirements

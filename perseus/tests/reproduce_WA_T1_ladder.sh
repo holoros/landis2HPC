@@ -9,4 +9,3 @@ bash tools/submit_WA_t0.sh
 echo "2. Sweep theta ladder..."
 bash tools/submit_WA_t1_ladder.sh "0.10 0.15 0.20 0.25 0.30 0.40 0.50 0.65 0.75 0.85 1.00"
 echo "3. Run leaderboard..."
-# See: docs/methods_paper_section_3_REFRESH.md
