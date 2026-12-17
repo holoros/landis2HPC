@@ -86,7 +86,6 @@ scenario-submission backend.
 
 ```bash
 # Browse the unreviewed draft text
-less docs/methods_paper_FINAL_ASSEMBLY.md
 
 # Open the Forest Intelligence GUI (scenario builder, growth curves, calibration)
 xdg-open perseus/dashboard/perseus_forest_intelligence_v1.html
@@ -130,10 +129,6 @@ landis2HPC/
 │   └── tests/                           # Reproducibility scripts
 │
 └── docs/                                # All documentation
-    ├── email_landis_foundation.md       # Original .NET 8 patch context (Layer 1)
-    ├── methods_paper_FINAL_ASSEMBLY.md  # Unreviewed draft text
-    ├── methods_paper_section_*.md       # Individual section drafts
-    ├── scenario_paper_*.md              # Companion paper (3 sections)
     ├── calibration_degeneracy_finding.md  # Novel methodological contribution
     ├── stress_validation_framework.md   # 6-test framework design
     ├── stress_validation_results.md     # Executed results (5 of 6 passing)
@@ -146,8 +141,6 @@ landis2HPC/
     ├── crossstate_literature_bias_memo.md  # Regional sign-flip synthesis
     ├── me_tier2_multiplier_structure_memo.md  # ME per-species correction structure
     ├── SESSION_HANDOFF_2026-05-21.md    # Latest session handoff
-    ├── deposit_plan.md                  # GitHub + Zenodo strategy
-    └── references.bib                   # 40-entry bibliography
 ```
 
 ## License

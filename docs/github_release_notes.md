@@ -46,20 +46,16 @@ Per-plot LL normalization (LL/n) recommended as a complementary safeguard. Full 
 ### What's in this release
 
 - Full PERSEUS framework: `perseus/` with tools, dashboard, disturbance agents, validation suite.
-- Unreviewed draft text: `docs/methods_paper_FINAL_ASSEMBLY.md` + assembled HTML render at `docs/manuscript_renders/PERSEUS_methods_paper_v1.0.html`.
 - Six validated v8 Apptainer disturbance extensions: Original Wind, Original Fire, Climate BDA (SBW Maine, SPB Georgia, MPB Washington), Hurricane v3 (Georgia).
 - Foundation .NET 8 console DLL patches required for v8 extension loading (`console-patch/`).
 - Six-test validation framework: k-fold CV, time-out-of-sample, leave-one-ecoregion-out, cross-state, bootstrap CI, IC perturbation.
 - PERSEUS Carbon Atlas v1.0 dashboard: `perseus/dashboard/atlas/` (single-file HTML, browser-only).
-- Submission prep: `docs/biorxiv_preprint_plan.md`, `docs/zenodo_deposit_metadata.json`, `docs/landis_foundation_registry_submission.md`.
 
 ### Getting started
 
 ```bash
 git clone https://github.com/holoros/landis2HPC.git
 cd landis2HPC && git checkout v1.0
-cat docs/v1.0_summary.md       # one-page overview
-cat docs/methods_paper_FINAL_ASSEMBLY.md   # manuscript assembly
 open perseus/dashboard/atlas/index.html    # Carbon Atlas v1.0
 ```
 
@@ -123,5 +119,3 @@ The runner exits its `squeue` wait at the moment only ~20 of 779 array tasks hav
 
 - **GA T2 v2 chain landing.** Job 10021254 running on Cardinal as of 2026-05-17 23:35 EDT. ETA ~16 hours. If it produces a credible Tier 2 GA vector with n ≥ 300 paired plots, v1.x will update Section 3.3 + the production calibration table to swap GA T1 → GA T2.
 - **Zenodo DOI mint** via GitHub-to-Zenodo webhook at the v1.0 tag.
-- **bioRxiv submission** per `docs/biorxiv_preprint_plan.md`.
-- **Foundation registry submission** per `docs/landis_foundation_registry_submission.md`.

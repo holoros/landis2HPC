@@ -4,15 +4,14 @@ Corrected 17 December 2026 on the owner's instruction, with AI assistance.
 
 ## Read this first
 
-This repository is research software and working notes. No manuscript based on it was submitted. Unreviewed draft text exists in `docs/`, but nothing was circulated to coauthors or sent to a journal or preprint server. No outside coauthors have been invited. Earlier text in the repository that said otherwise was wrong and has been corrected. In particular, Melissa Lucash and Robert Scheller are not coauthors of anything described here and were never invited to be. The names appeared in planning documents generated with AI assistance.
+This repository is research software and working notes. No manuscript based on it was submitted. Unreviewed draft text that was in `docs/` has been removed (it remains in git history); nothing was ever circulated to coauthors or sent to a journal or preprint server. No outside coauthors have been invited. Earlier text in the repository that said otherwise was wrong and has been corrected. In particular, Melissa Lucash and Robert Scheller are not coauthors of anything described here and were never invited to be. The names appeared in planning documents generated with AI assistance.
 
 ## What each kind of file is
 
 | Kind of file | Status |
 |:-|:-|
 | `console-patch/`, `pipeline/`, `perseus/` code | Working research code. Run on OSC Cardinal. Not independently reviewed. |
-| `docs/methods_paper_*.md`, `docs/scenario_paper_*.md`, `docs/manuscript_renders/` | Unreviewed draft text generated with AI assistance. Not a manuscript in preparation for any named journal. Numbers in them have not been re-verified against run outputs. |
-| `docs/coauthor_review_email_draft.md`, `docs/email_landis_foundation.md`, `docs/biorxiv_preprint_plan.md`, `docs/deposit_plan.md`, `docs/landis_foundation_registry_submission.md` | Planning drafts. Nothing described in them was sent, posted or submitted. |
+| Draft manuscript text, manuscript renders, bibliographies, coauthor and preprint plans, deposit plans and registry submission drafts | Removed from the repository on 17 December 2026. They were unreviewed AI assisted drafts and remain only in git history before that date. |
 | `docs/SESSION_HANDOFF_*.md`, `RESUME_PROMPT_*.md` | Internal work logs. |
 
 ## What has been checked
