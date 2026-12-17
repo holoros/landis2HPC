@@ -1,3 +1,5 @@
+> **Status notice (17 December 2026).** This file is unreviewed planning or draft text generated with AI assistance. No manuscript based on it was submitted, and it was not circulated to coauthors. Statements about submission, acceptance, coauthors or authorship in it are not true. See `docs/STATUS.md`.
+
 # PERSEUS GitHub + Zenodo deposit plan
 
 **Repository:** `github.com/CRSF-UMaine/perseus-multistate-calibration`
@@ -122,10 +124,7 @@ xdg-open dashboard/perseus_scenario_explorer.html
 
 ## Citation
 
-> Weiskittel, A.R., Lucash, M.S., Scheller, R.M., et al. (2026).
-> Multi-state inverse parameterization of LANDIS-II Biomass Succession against
-> the FIA inventory cycle: a calibration ladder for Maine, Georgia, and Washington
-> forests. *Environmental Modelling & Software*, accepted.
+> Weiskittel, A.R. (2026). PERSEUS multi-state LANDIS-II calibration framework (v1.8) [Software]. Zenodo. https://doi.org/10.5281/zenodo.20526411
 
 ## Reproducibility
 
@@ -213,11 +212,7 @@ title: "PERSEUS: Multi-state LANDIS-II calibration framework"
 creators:
   - name: "Weiskittel, Aaron R."
     affiliation: "Center for Research on Sustainable Forests, University of Maine"
-    orcid: "0000-0001-7976-9296"  # actual; verify before deposit
-  - name: "Lucash, Melissa S."
-    affiliation: "University of Oregon"
-  - name: "Scheller, Robert M."
-    affiliation: "NC State University"
+    orcid: "0000-0003-2534-4478"
 keywords:
   - "LANDIS-II"
   - "forest landscape modeling"
@@ -228,9 +223,6 @@ keywords:
   - "Georgia"
   - "Washington"
   - "biomass succession"
-related_identifiers:
-  - identifier: "10.xxxx/xxxxx"  # paper DOI when accepted
-    relation: "isSupplementTo"
     resource_type: "publication-article"
 upload_type: "software"
 description: |

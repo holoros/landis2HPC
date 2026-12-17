@@ -1,3 +1,5 @@
+> **Status notice (17 December 2026).** This file is unreviewed planning or draft text generated with AI assistance. No manuscript based on it was submitted, and it was not circulated to coauthors. Statements about submission, acceptance, coauthors or authorship in it are not true. See `docs/STATUS.md`.
+
 # Section 4. Discussion
 
 **~1,500 words. Target: Environmental Modelling & Software.**

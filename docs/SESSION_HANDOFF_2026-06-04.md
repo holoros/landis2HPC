@@ -1,9 +1,11 @@
+> **Status notice (17 December 2026).** This file is unreviewed planning or draft text generated with AI assistance. No manuscript based on it was submitted, and it was not circulated to coauthors. Statements in it about submission, acceptance, coauthors or authorship are not true. See `docs/STATUS.md`.
+
 # PERSEUS session handoff — 2026-06-04
 
 **Repo:** github.com/holoros/landis2HPC, branch main, in sync with origin
 **Latest tag:** v1.9 (2026-06-04)
 **Latest commit:** a01b924 (v1.9: IN+OH statewide carbon)
-**Zenodo DOI:** 10.5281/zenodo.20526411 (concept DOI; v1.8 deposit live)
+**Zenodo DOI:** 10.5281/zenodo.20526411 (version v1.8; concept DOI is 10.5281/zenodo.20526410) (concept DOI; v1.8 deposit live)
 **Supersedes:** SESSION_HANDOFF_2026-06-03
 
 ## 1. Headline state

@@ -1,3 +1,5 @@
+> **Status notice (17 December 2026).** This file is unreviewed planning or draft text generated with AI assistance. No manuscript based on it was submitted, and it was not circulated to coauthors. Statements in it about submission, acceptance, coauthors or authorship are not true. See `docs/STATUS.md`.
+
 # PERSEUS Scenario Paper — Sections 3 (Results), 4 (Discussion), 5 (Conclusions)
 
 **Draft, 2026-05-16. ~2,800 words combined. Target: Forest Ecology and Management.**

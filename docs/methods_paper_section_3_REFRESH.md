@@ -1,3 +1,5 @@
+> **Status notice (17 December 2026).** This file is unreviewed planning or draft text generated with AI assistance. No manuscript based on it was submitted, and it was not circulated to coauthors. Statements about submission, acceptance, coauthors or authorship in it are not true. See `docs/STATUS.md`.
+
 # Methods Paper Section 3 (Results) — Refreshed with definitive numbers
 
 **2026-05-16 PM refresh.** Replaces Section 3.2 placeholders for WA with final ladder values. Section 3.1, 3.3-3.7 retain prior drafts.

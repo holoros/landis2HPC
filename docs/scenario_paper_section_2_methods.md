@@ -1,3 +1,5 @@
+> **Status notice (17 December 2026).** This file is unreviewed planning or draft text generated with AI assistance. No manuscript based on it was submitted, and it was not circulated to coauthors. Statements in it about submission, acceptance, coauthors or authorship are not true. See `docs/STATUS.md`.
+
 # Scenario Paper Section 2. Methods (draft)
 
 **Companion to "Multi-state inverse parameterization of LANDIS-II Biomass Succession"**

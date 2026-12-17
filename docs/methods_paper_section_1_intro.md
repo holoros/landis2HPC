@@ -1,3 +1,5 @@
+> **Status notice (17 December 2026).** This file is unreviewed planning or draft text generated with AI assistance. No manuscript based on it was submitted, and it was not circulated to coauthors. Statements about submission, acceptance, coauthors or authorship in it are not true. See `docs/STATUS.md`.
+
 # Multi-state inverse parameterization of LANDIS-II Biomass Succession against the FIA inventory cycle: a calibration ladder for Maine, Georgia, and Washington forests
 
 ## Section 1. Introduction

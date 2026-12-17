@@ -1,8 +1,8 @@
 # v1.8 Zenodo deposit
 
-**Concept DOI** (always points at the latest version): 10.5281/zenodo.20526411
+**Version DOI (v1.8):** 10.5281/zenodo.20526411 (concept DOI, always the latest version: 10.5281/zenodo.20526410; both checked against the Zenodo API 2026-12-17)
 **Record URL:** https://zenodo.org/record/20526411
-**Published:** 2026-06-03
+**Published:** 2026-06-02 (per the Zenodo API, 17 December 2026)
 **Token used:** perseus-v1.8-deposit (revoke after use)
 
 ## Deposit contents

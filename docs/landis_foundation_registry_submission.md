@@ -1,3 +1,5 @@
+> **Status notice (17 December 2026).** This file is unreviewed planning or draft text generated with AI assistance. No manuscript based on it was submitted, and it was not circulated to coauthors. Statements about submission, acceptance, coauthors or authorship in it are not true. See `docs/STATUS.md`.
+
 # LANDIS-II Foundation tool registry submission — draft
 
 **Target:** https://landis-ii.org/extensions or equivalent community tool listing
@@ -24,7 +26,7 @@ Georgia, and Washington forests.
 **Repository:** https://github.com/holoros/landis2HPC
 **License:** MIT
 **Reproducibility:** Apptainer-based; runs on any SLURM HPC cluster
-**Status:** v1.0 released 2026-05-17. Manuscript submission to *Environmental Modelling & Software* pending co-author review.
+**Status:** v1.0 released 2026-05-17. No journal manuscript has been submitted and no coauthors have been invited. Draft text in this repository is unreviewed.
 
 ### What PERSEUS provides
 
@@ -80,11 +82,7 @@ in v8 Apptainer.
 ### Citation guidance
 
 ```
-Weiskittel, A.R., Lucash, M.S., Scheller, R.M., et al. (2026).
-Multi-state inverse parameterization of LANDIS-II Biomass Succession
-against the FIA inventory cycle: a calibration ladder for Maine, Georgia,
-and Washington forests. Environmental Modelling & Software, submitted.
-github.com/holoros/landis2HPC.
+Weiskittel, A.R. (2026). PERSEUS multi-state LANDIS-II calibration framework (v1.8) [Software]. Zenodo. https://doi.org/10.5281/zenodo.20526411
 ```
 
 ### Registry listing details (proposed for landis-ii.org/extensions)
@@ -98,8 +96,8 @@ github.com/holoros/landis2HPC.
 | License | MIT |
 | Documentation | https://github.com/holoros/landis2HPC/blob/main/perseus/README.md |
 | Source code | https://github.com/holoros/landis2HPC |
-| Citation | Weiskittel et al. (2026) Environmental Modelling & Software, submitted |
-| Status | Stable v1.0 (manuscript in review) |
+| Citation | Weiskittel, A.R. (2026). Software release, github.com/holoros/landis2HPC (no manuscript) |
+| Status | Stable v1.0 (software release; no manuscript submitted) |
 | Compatibility | LANDIS-II v8.0 with Apptainer + bind-mounted patched DLLs |
 | Last updated | 2026-05-17 |
 | Maintainer | Aaron Weiskittel (aaron.weiskittel@maine.edu) |

@@ -164,10 +164,7 @@ overfitting concerns. Five of six tests are executed and passing:
 ## Citation
 
 ```
-Weiskittel, A.R., Lucash, M.S., Scheller, R.M., et al. (2026).
-Multi-state inverse parameterization of LANDIS-II Biomass Succession
-against the FIA inventory cycle: a calibration ladder for Maine, Georgia,
-and Washington forests. Environmental Modelling & Software, submitted.
+Weiskittel, A.R. (2026). PERSEUS multi-state LANDIS-II calibration framework (v1.8) [Software]. Zenodo. https://doi.org/10.5281/zenodo.20526411
 ```
 
 ## Hardware requirements

@@ -1,3 +1,5 @@
+> **Status notice (17 December 2026).** This file is unreviewed planning or draft text generated with AI assistance. No manuscript based on it was submitted, and it was not circulated to coauthors. Statements in it about submission, acceptance, coauthors or authorship are not true. See `docs/STATUS.md`.
+
 # GitHub release notes (for `Releases` UI on `holoros/landis2HPC`)
 
 Paste each section as the body of the corresponding tag release on GitHub. Each tag should have its own release; use the `v1.0` release as the entry point that links to the manuscript + Carbon Atlas dashboard.
@@ -6,11 +8,11 @@ Paste each section as the body of the corresponding tag release on GitHub. Each 
 
 ## v1.0 — Multi-state LANDIS-II calibration framework
 
-**Released 2026-05-17. Anchor release for the PERSEUS methods paper.**
+**Released 2026-05-17. Software release.**
 
 PERSEUS is a four-tier calibration framework for LANDIS-II Biomass Succession against the USDA Forest Inventory and Analysis (FIA) multi-cycle hindcast. v1.0 includes production calibrations for Maine, Georgia, and Washington forests; six validated v8 Apptainer disturbance extensions; the Foundation .NET 8 DLL patches required for v8 extension loading; a six-test validation framework; and a paper-novel three-mode calibration degeneracy taxonomy with corresponding driver guards.
 
-### Production calibrations (manuscript-grade)
+### Production calibrations (unverified draft results)
 
 | State | Tier | LL | n_pairs | Per-plot LL | 100-yr biomass shift vs T0 |
 |---|---|---|---|---|---|
@@ -44,7 +46,7 @@ Per-plot LL normalization (LL/n) recommended as a complementary safeguard. Full 
 ### What's in this release
 
 - Full PERSEUS framework: `perseus/` with tools, dashboard, disturbance agents, validation suite.
-- Methods paper draft: `docs/methods_paper_FINAL_ASSEMBLY.md` + assembled HTML render at `docs/manuscript_renders/PERSEUS_methods_paper_v1.0.html`.
+- Unreviewed draft text: `docs/methods_paper_FINAL_ASSEMBLY.md` + assembled HTML render at `docs/manuscript_renders/PERSEUS_methods_paper_v1.0.html`.
 - Six validated v8 Apptainer disturbance extensions: Original Wind, Original Fire, Climate BDA (SBW Maine, SPB Georgia, MPB Washington), Hurricane v3 (Georgia).
 - Foundation .NET 8 console DLL patches required for v8 extension loading (`console-patch/`).
 - Six-test validation framework: k-fold CV, time-out-of-sample, leave-one-ecoregion-out, cross-state, bootstrap CI, IC perturbation.
@@ -63,7 +65,7 @@ open perseus/dashboard/atlas/index.html    # Carbon Atlas v1.0
 
 ### Citation
 
-Weiskittel, A.R., Lucash, M.S., Scheller, R.M. (2026). *Multi-state inverse parameterization of LANDIS-II Biomass Succession against the FIA inventory cycle: a calibration ladder for Maine, Georgia, and Washington forests.* Environmental Modelling & Software, submitted. github.com/holoros/landis2HPC (v1.0).
+Weiskittel, A.R. (2026). PERSEUS multi-state LANDIS-II calibration framework (v1.8) [Software]. Zenodo. https://doi.org/10.5281/zenodo.20526411
 
 ---
 

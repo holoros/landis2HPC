@@ -1,6 +1,8 @@
+> **Status notice (17 December 2026).** This file is unreviewed planning or draft text generated with AI assistance. No manuscript based on it was submitted, and it was not circulated to coauthors. Statements in it about submission, acceptance, coauthors or authorship are not true. See `docs/STATUS.md`.
+
 # Climate-by-harvest-by-disturbance scenarios for forest carbon and management in Maine, Georgia, and Washington under calibrated LANDIS-II projections
 
-**Companion paper to Weiskittel et al. (in prep), "Multi-state inverse parameterization of LANDIS-II Biomass Succession."**
+**Unreviewed AI assisted draft. No companion manuscript exists.**
 
 ## Section 1. Introduction (draft, ~900 words)
 
